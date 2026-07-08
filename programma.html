@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programma &amp; standen | Kwiek '78</title>
+  <meta name="description" content="Wedstrijdprogramma, uitslagen en standen per team van Kwiek '78. Demopagina met voorbeelddata.">
+  <link rel="icon" href="logo-512.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===================== NAVIGATIE ===================== -->
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <img src="logo-512.png" alt="Logo Kwiek '78">
+        <span class="brand-name">Kwiek '78</span>
+      </a>
+      <button class="nav-toggle" aria-label="Menu openen" aria-expanded="false"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
+      <ul class="nav-links">
+        <li><a href="index.html#nieuws">Nieuws</a></li>
+        <li><a href="index.html#agenda">Agenda</a></li>
+        <li><a href="index.html#sponsors">Sponsors</a></li>
+        <li><a href="programma.html" aria-current="page">Programma &amp; standen</a></li>
+        <li class="nav-cta"><a class="btn btn-primary" href="index.html#lidworden">Word lid</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== PAGINAKOP ===================== -->
+    <section class="page-hero">
+      <div class="container">
+        <h1>Programma <span class="accent">&amp;</span> standen</h1>
+        <p>Het wedstrijdprogramma, de uitslagen en de actuele stand per team. Kies hieronder een elftal. Demopagina met voorbeelddata.</p>
+      </div>
+    </section>
+
+    <!-- ===================== TEAMS ===================== -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+
+        <div class="team-tabs" role="tablist" aria-label="Kies een team">
+          <button class="team-tab active" role="tab" aria-selected="true" data-team="heren1">Heren 1</button>
+          <button class="team-tab" role="tab" aria-selected="false" data-team="heren2">Heren 2</button>
+          <button class="team-tab" role="tab" aria-selected="false" data-team="heren3">Heren 3</button>
+          <button class="team-tab" role="tab" aria-selected="false" data-team="jo19">JO19-1</button>
+        </div>
+
+        <!-- ========== HEREN 1 ========== -->
+        <div class="team-panel active" id="panel-heren1" role="tabpanel">
+          <div class="panel-grid" id="uitslagen">
+            <div class="data-card">
+              <h3>Programma</h3>
+              <p class="sub">Komende wedstrijden &middot; Heren 1</p>
+              <div class="table-scroll">
+                <table>
+                  <thead>
+                    <tr><th>Datum</th><th>Wedstrijd</th><th>Aanvang</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>za 6 sep</td><td>Kwiek '78 1 - SC Purmerland 1</td><td>14:00</td></tr>
+                    <tr><td>za 13 sep</td><td>Ilpendam 1 - Kwiek '78 1</td><td>14:30</td></tr>
+                    <tr><td>za 20 sep</td><td>Kwiek '78 1 - Kwadijk 1</td><td>14:00</td></tr>
+                    <tr><td>za 27 sep</td><td>ZOB 1 - Kwiek '78 1</td><td>14:00</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <div class="data-card">
+              <h3>Uitslagen</h3>
+              <p class="sub">Laatst gespeelde wedstrijden &middot; oefenprogramma</p>
+              <div class="table-scroll">
+                <table>
+                  <thead>
+                    <tr><th></th><th>Wedstrijd</th><th>Uitslag</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td class="num"><span class="result-tag w">W</span></td><td>Kwiek '78 1 - Kwadijk 1</td><td class="score">4 - 1</td></tr>
+                    <tr><td class="num"><span class="result-tag w">W</span></td><td>Berdos 1 - Kwiek '78 1</td><td class="score">0 - 3</td></tr>
+                    <tr><td class="num"><span class="result-tag g">G</span></td><td>Kwiek '78 1 - De Wherevogels 2</td><td class="score">2 - 2</td></tr>
+                    <tr><td class="num"><span class="result-tag v">V</span></td><td>Purmersteijn 2 - Kwiek '78 1</td><td class="score">3 - 1</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div class="data-card" id="standen">
+            <h3>Stand</h3>
+            <p class="sub">Vijfde klasse B &middot; seizoen 2026/2027</p>
+            <div class="table-scroll">
+              <table>
+                <thead>
+                  <tr><th class="num">#</th><th>Team</th><th class="num">G</th><th class="num">W</th><th class="num">GL</th><th class="num">V</th><th class="num">DS</th><th class="num">P</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td class="num">1</td><td>SC Purmerland 1</td><td class="num">4</td><td class="num">4</td><td class="num">0</td><td class="num">0</td><td class="num">+9</td><td class="num">12</td></tr>
+                  <tr class="is-kwiek"><td class="num">2</td><td>Kwiek '78 1</td><td class="num">4</td><td class="num">3</td><td class="num">1</td><td class="num">0</td><td class="num">+8</td><td class="num">10</td></tr>
+                  <tr><td class="num">3</td><td>Ilpendam 1</td><td class="num">4</td><td class="num">3</td><td class="num">0</td><td class="num">1</td><td class="num">+6</td><td class="num">9</td></tr>
+                  <tr><td class="num">4</td><td>Kwadijk 1</td><td class="num">4</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="num">+3</td><td class="num">7</td></tr>
+                  <tr><td class="num">5</td><td>ZOB 1</td><td class="num">4</td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="num">0</td><td class="num">6</td></tr>
+                  <tr><td class="num">6</td><td>Berdos 1</td><td class="num">4</td><td class="num">1</td><td class="num">2</td><td class="num">1</td><td class="num">-1</td><td class="num">5</td></tr>
+                  <tr><td class="num">7</td><td>De Beemster 2</td><td class="num">4</td><td class="num">1</td><td class="num">1</td><td class="num">2</td><td class="num">-2</td><td class="num">4</td></tr>
+                  <tr><td class="num">8</td><td>Sporting Zaanstreek 1</td><td class="num">4</td><td class="num">1</td><td class="num">0</td><td class="num">3</td><td class="num">-5</td><td class="num">3</td></tr>
+                  <tr><td class="num">9</td><td>Vitesse '22 3</td><td class="num">4</td><td class="num">0</td><td class="num">2</td><td class="num">2</td><td class="num">-7</td><td class="num">2</td></tr>
+                  <tr><td class="num">10</td><td>DZS 1</td><td class="num">4</td><td class="num">0</td><td class="num">1</td><td class="num">3</td><td class="num">-11</td><td class="num">1</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- ========== HEREN 2 ========== -->
+        <div class="team-panel" id="panel-heren2" role="tabpanel">
+          <div class="panel-grid">
+            <div class="data-card">
+              <h3>Programma</h3>
+              <p class="sub">Komende wedstrijden &middot; Heren 2</p>
+              <div class="table-scroll">
+                <table>
+                  <thead>
+                    <tr><th>Datum</th><th>Wedstrijd</th><th>Aanvang</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>za 6 sep</td><td>Kwiek '78 2 - Purmersteijn 4</td><td>11:30</td></tr>
+                    <tr><td>za 13 sep</td><td>Monnickendam 3 - Kwiek '78 2</td><td>12:00</td></tr>
+                    <tr><td>za 20 sep</td><td>Kwiek '78 2 - De Wherevogels 3</td><td>11:30</td></tr>
+                    <tr><td>za 27 sep</td><td>FC Uitgeest 5 - Kwiek '78 2</td><td>13:00</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <div class="data-card">
+              <h3>Uitslagen</h3>
+              <p class="sub">Laatst gespeelde wedstrijden &middot; oefenprogramma</p>
+              <div class="table-scroll">
+                <table>
+                  <thead>
+                    <tr><th></th><th>Wedstrijd</th><th>Uitslag</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td class="num"><span class="result-tag w">W</span></td><td>Kwiek '78 2 - Monnickendam 3</td><td class="score">3 - 2</td></tr>
+                    <tr><td class="num"><span class="result-tag v">V</span></td><td>De Wherevogels 3 - Kwiek '78 2</td><td class="score">2 - 0</td></tr>
+                    <tr><td class="num"><span class="result-tag w">W</span></td><td>Kwiek '78 2 - Ilpendam 2</td><td class="score">5 - 2</td></tr>
+                    <tr><td class="num"><span class="result-tag g">G</span></td><td>Kwadijk 2 - Kwiek '78 2</td><td class="score">1 - 1</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div class="data-card">
+            <h3>Stand</h3>
+            <p class="sub">Reserve vierde klasse 12 &middot; seizoen 2026/2027</p>
+            <div class="table-scroll">
+              <table>
+                <thead>
+                  <tr><th class="num">#</th><th>Team</th><th class="num">G</th><th class="num">W</th><th class="num">GL</th><th class="num">V</th><th class="num">DS</th><th class="num">P</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td class="num">1</td><td>Purmersteijn 4</td><td class="num">4</td><td class="num">3</td><td class="num">1</td><td class="num">0</td><td class="num">+7</td><td class="num">10</td></tr>
+                  <tr><td class="num">2</td><td>De Wherevogels 3</td><td class="num">4</td><td class="num">3</td><td class="num">0</td><td class="num">1</td><td class="num">+5</td><td class="num">9</td></tr>
+                  <tr class="is-kwiek"><td class="num">3</td><td>Kwiek '78 2</td><td class="num">4</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="num">+4</td><td class="num">7</td></tr>
+                  <tr><td class="num">4</td><td>Monnickendam 3</td><td class="num">4</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="num">+2</td><td class="num">7</td></tr>
+                  <tr><td class="num">5</td><td>FC Uitgeest 5</td><td class="num">4</td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="num">-1</td><td class="num">6</td></tr>
+                  <tr><td class="num">6</td><td>Ilpendam 2</td><td class="num">4</td><td class="num">1</td><td class="num">1</td><td class="num">2</td><td class="num">-3</td><td class="num">4</td></tr>
+                  <tr><td class="num">7</td><td>Kwadijk 2</td><td class="num">4</td><td class="num">0</td><td class="num">3</td><td class="num">1</td><td class="num">-4</td><td class="num">3</td></tr>
+                  <tr><td class="num">8</td><td>Zilvermeeuwen 4</td><td class="num">4</td><td class="num">0</td><td class="num">1</td><td class="num">3</td><td class="num">-10</td><td class="num">1</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- ========== HEREN 3 ========== -->
+        <div class="team-panel" id="panel-heren3" role="tabpanel">
+          <div class="panel-grid">
+            <div class="data-card">
+              <h3>Programma</h3>
+              <p class="sub">Komende wedstrijden &middot; Heren 3</p>
+              <div class="table-scroll">
+                <table>
+                  <thead>
+                    <tr><th>Datum</th><th>Wedstrijd</th><th>Aanvang</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>za 6 sep</td><td>Kwiek '78 3 - De Beemster 4</td><td>14:30</td></tr>
+                    <tr><td>za 13 sep</td><td>Purmerend 5 - Kwiek '78 3</td><td>12:45</td></tr>
+                    <tr><td>za 20 sep</td><td>Kwiek '78 3 - WSV 30 4</td><td>14:30</td></tr>
+                    <tr><td>za 27 sep</td><td>Monnickendam 4 - Kwiek '78 3</td><td>14:30</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <div class="data-card">
+              <h3>Uitslagen</h3>
+              <p class="sub">Laatst gespeelde wedstrijden &middot; oefenprogramma</p>
+              <div class="table-scroll">
+                <table>
+                  <thead>
+                    <tr><th></th><th>Wedstrijd</th><th>Uitslag</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td class="num"><span class="result-tag w">W</span></td><td>Kwiek '78 3 - Purmerend 5</td><td class="score">6 - 2</td></tr>
+                    <tr><td class="num"><span class="result-tag w">W</span></td><td>WSV 30 4 - Kwiek '78 3</td><td class="score">1 - 4</td></tr>
+                    <tr><td class="num"><span class="result-tag v">V</span></td><td>Kwiek '78 3 - Monnickendam 4</td><td class="score">2 - 3</td></tr>
+                    <tr><td class="num"><span class="result-tag w">W</span></td><td>De Beemster 4 - Kwiek '78 3</td><td class="score">0 - 5</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div class="data-card">
+            <h3>Stand</h3>
+            <p class="sub">Reserve zesde klasse 08 &middot; seizoen 2026/2027</p>
+            <div class="table-scroll">
+              <table>
+                <thead>
+                  <tr><th class="num">#</th><th>Team</th><th class="num">G</th><th class="num">W</th><th class="num">GL</th><th class="num">V</th><th class="num">DS</th><th class="num">P</th></tr>
+                </thead>
+                <tbody>
+                  <tr class="is-kwiek"><td class="num">1</td><td>Kwiek '78 3</td><td class="num">4</td><td class="num">3</td><td class="num">0</td><td class="num">1</td><td class="num">+11</td><td class="num">9</td></tr>
+                  <tr><td class="num">2</td><td>Monnickendam 4</td><td class="num">4</td><td class="num">3</td><td class="num">0</td><td class="num">1</td><td class="num">+6</td><td class="num">9</td></tr>
+                  <tr><td class="num">3</td><td>Purmerend 5</td><td class="num">4</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="num">+3</td><td class="num">7</td></tr>
+                  <tr><td class="num">4</td><td>WSV 30 4</td><td class="num">4</td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="num">-2</td><td class="num">6</td></tr>
+                  <tr><td class="num">5</td><td>De Beemster 4</td><td class="num">4</td><td class="num">1</td><td class="num">1</td><td class="num">2</td><td class="num">-6</td><td class="num">4</td></tr>
+                  <tr><td class="num">6</td><td>Zilvermeeuwen 6</td><td class="num">4</td><td class="num">0</td><td class="num">0</td><td class="num">4</td><td class="num">-12</td><td class="num">0</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- ========== JO19-1 ========== -->
+        <div class="team-panel" id="panel-jo19" role="tabpanel">
+          <div class="panel-grid">
+            <div class="data-card">
+              <h3>Programma</h3>
+              <p class="sub">Komende wedstrijden &middot; JO19-1</p>
+              <div class="table-scroll">
+                <table>
+                  <thead>
+                    <tr><th>Datum</th><th>Wedstrijd</th><th>Aanvang</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>za 6 sep</td><td>Kwiek '78 JO19-1 - Purmersteijn JO19-2</td><td>10:00</td></tr>
+                    <tr><td>za 13 sep</td><td>Kwadijk JO19-1 - Kwiek '78 JO19-1</td><td>11:00</td></tr>
+                    <tr><td>za 20 sep</td><td>Kwiek '78 JO19-1 - Ilpendam JO19-1</td><td>10:00</td></tr>
+                    <tr><td>za 27 sep</td><td>De Wherevogels JO19-2 - Kwiek '78 JO19-1</td><td>10:30</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <div class="data-card">
+              <h3>Uitslagen</h3>
+              <p class="sub">Laatst gespeelde wedstrijden &middot; oefenprogramma</p>
+              <div class="table-scroll">
+                <table>
+                  <thead>
+                    <tr><th></th><th>Wedstrijd</th><th>Uitslag</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td class="num"><span class="result-tag g">G</span></td><td>Kwiek '78 JO19-1 - Kwadijk JO19-1</td><td class="score">2 - 2</td></tr>
+                    <tr><td class="num"><span class="result-tag w">W</span></td><td>Ilpendam JO19-1 - Kwiek '78 JO19-1</td><td class="score">1 - 3</td></tr>
+                    <tr><td class="num"><span class="result-tag w">W</span></td><td>Kwiek '78 JO19-1 - De Beemster JO19-1</td><td class="score">4 - 0</td></tr>
+                    <tr><td class="num"><span class="result-tag v">V</span></td><td>Purmersteijn JO19-2 - Kwiek '78 JO19-1</td><td class="score">2 - 1</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div class="data-card">
+            <h3>Stand</h3>
+            <p class="sub">JO19 derde divisie 05 &middot; seizoen 2026/2027</p>
+            <div class="table-scroll">
+              <table>
+                <thead>
+                  <tr><th class="num">#</th><th>Team</th><th class="num">G</th><th class="num">W</th><th class="num">GL</th><th class="num">V</th><th class="num">DS</th><th class="num">P</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td class="num">1</td><td>Purmersteijn JO19-2</td><td class="num">4</td><td class="num">4</td><td class="num">0</td><td class="num">0</td><td class="num">+8</td><td class="num">12</td></tr>
+                  <tr class="is-kwiek"><td class="num">2</td><td>Kwiek '78 JO19-1</td><td class="num">4</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="num">+5</td><td class="num">7</td></tr>
+                  <tr><td class="num">3</td><td>Kwadijk JO19-1</td><td class="num">4</td><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="num">+2</td><td class="num">7</td></tr>
+                  <tr><td class="num">4</td><td>Ilpendam JO19-1</td><td class="num">4</td><td class="num">1</td><td class="num">1</td><td class="num">2</td><td class="num">-3</td><td class="num">4</td></tr>
+                  <tr><td class="num">5</td><td>De Wherevogels JO19-2</td><td class="num">4</td><td class="num">1</td><td class="num">1</td><td class="num">2</td><td class="num">-4</td><td class="num">4</td></tr>
+                  <tr><td class="num">6</td><td>De Beemster JO19-1</td><td class="num">4</td><td class="num">0</td><td class="num">0</td><td class="num">4</td><td class="num">-8</td><td class="num">0</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================== TEAMPAGINA HEREN 3 ===================== -->
+    <section class="section section-white" id="heren-3">
+      <div class="container team-spotlight">
+        <div class="team-photo">
+          <img src="heren-3-3.jpg" alt="Teamfoto van Kwiek '78 Heren 3, seizoen 2026/2027">
+        </div>
+        <div>
+          <h2 class="section-title">Kwiek '78 <span class="accent">Heren 3</span></h2>
+          <p class="section-intro">Het gezelligste elftal van het sportpark, maar op zaterdag bloedserieus. Heren 3 kwam vorig seizoen net punten tekort voor de titel en gaat er dit jaar opnieuw vol voor.</p>
+          <ul class="fact-list">
+            <li><span>Competitie</span><span>Reserve zesde klasse 08</span></li>
+            <li><span>Trainer / leider</span><span>Hans Tol</span></li>
+            <li><span>Aanvoerder</span><span>Rik Huisman</span></li>
+            <li><span>Training</span><span>Donderdag 20:00 uur, kunstgras</span></li>
+            <li><span>Thuiswedstrijden</span><span>Zaterdag 14:30 uur, veld 2</span></li>
+            <li><span>Shirtsponsor</span><span>Spare Rib Express</span></li>
+          </ul>
+          <h3 style="font-size: 1.25rem; margin-bottom: 14px;">Selectie</h3>
+          <div class="selectie-names">
+            <span>Rik Huisman</span>
+            <span>Chris Buis</span>
+            <span>Wouter Steenmeijer</span>
+            <span>Bart Jongeneel</span>
+            <span>Yelmer Koning</span>
+            <span>Sem Ridder</span>
+            <span>Finn Bonouvrie</span>
+            <span>Siem Groot</span>
+            <span>Remko Schaap</span>
+            <span>Barry van der Oord</span>
+            <span>Joost Kramer</span>
+            <span>Thijs Roozendaal</span>
+            <span>Melle de Boer</span>
+            <span>Daan Portegies</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <div class="badge"><img src="logo-512.png" alt="Logo Kwiek '78"></div>
+            <span class="name">Kwiek '78</span>
+          </div>
+          <p class="footer-tag">Voetbalvereniging sinds 1978. Van maandag tot en met zaterdag tot 19:30 uur steunen we de rookvrije generatie.</p>
+          <div class="footer-socials">
+            <a class="soc" href="index.html#top" aria-label="Facebook"><img src="https://cdn.simpleicons.org/facebook/ffffff" alt=""></a>
+            <a class="soc" href="index.html#top" aria-label="Instagram"><img src="https://cdn.simpleicons.org/instagram/ffffff" alt=""></a>
+            <a class="soc soc-accent" href="index.html#top" aria-label="YouTube"><img src="https://cdn.simpleicons.org/youtube/ffffff" alt=""></a>
+          </div>
+        </div>
+        <div>
+          <h4>Snel naar</h4>
+          <ul class="footer-links">
+            <li><a href="index.html#nieuws">Laatste nieuws</a></li>
+            <li><a href="index.html#agenda">Agenda</a></li>
+            <li><a href="index.html#sponsors">Hoofdsponsors</a></li>
+            <li><a href="index.html#lidworden">Word lid</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Voetbal</h4>
+          <ul class="footer-links">
+            <li><a href="programma.html">Wedstrijdprogramma</a></li>
+            <li><a href="programma.html#uitslagen">Uitslagen</a></li>
+            <li><a href="programma.html#standen">Standen</a></li>
+            <li><a href="programma.html#heren-3">Heren 3</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Kwiek '78</span>
+        <span>Demopagina met voorbeelddata</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
